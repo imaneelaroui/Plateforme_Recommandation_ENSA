@@ -1,0 +1,110 @@
+{% extends "recommendation/base.html" %}
+
+{% block content %}
+<style>
+    /* Section En-tête Projets */
+    .projects-header {
+        background: linear-gradient(135deg, #1a1a1a 0%, #34495e 100%);
+        color: white;
+        padding: 60px 0;
+        border-radius: 0 0 50px 50px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        margin-bottom: 50px;
+    }
+
+    /* Cartes de projets colorées */
+    .project-card {
+        background: white;
+        border: none;
+        border-radius: 20px;
+        overflow: hidden;
+        transition: 0.4s ease;
+        height: 100%;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    .project-card:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    /* Bandeaux de couleurs par catégorie */
+    .category-strip {
+        height: 8px;
+        width: 100%;
+    }
+    
+    .bg-software { background-color: #3498db; } /* Bleu Software */
+    .bg-embedded { background-color: #e74c3c; } /* Rouge Embarqué */
+    .bg-energy   { background-color: #27ae60; } /* Vert Énergie */
+
+    .project-body { padding: 30px; }
+    
+    .project-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    .tag {
+        font-size: 0.75rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        padding: 5px 12px;
+        border-radius: 50px;
+        display: inline-block;
+        margin-bottom: 15px;
+    }
+
+    .tag-software { background: #ebf5fb; color: #3498db; }
+    .tag-embedded { background: #fdf2f2; color: #e74c3c; }
+    .tag-energy   { background: #f0f9f4; color: #27ae60; }
+</style>
+
+<div class="projects-header text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-3"><i class="fas fa-lightbulb me-3" style="color: #e67e22;"></i>Laboratoire d'Innovation</h1>
+        <p class="lead">Découvrez les projets phares réalisés par les étudiants de l'ENSA Tanger</p>
+    </div>
+</div>
+
+<div class="container mb-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="category-strip bg-software"></div>
+                <div class="project-body text-center">
+                    <span class="tag tag-software">GINF / GSTR</span>
+                    <i class="fas fa-brain project-icon" style="color: #3498db;"></i>
+                    <h4 class="fw-bold">AI Predictive Campus</h4>
+                    <p class="text-muted">Système intelligent de gestion des flux d'étudiants et optimisation des ressources du campus.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="category-strip bg-embedded"></div>
+                <div class="project-body text-center">
+                    <span class="tag tag-embedded">GSEA / Mécatronique</span>
+                    <i class="fas fa-robot project-icon" style="color: #e74c3c;"></i>
+                    <h4 class="fw-bold">Autonomous Rover</h4>
+                    <p class="text-muted">Conception d'un véhicule autonome capable de cartographier les zones difficiles d'accès.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="project-card">
+                <div class="category-strip bg-energy"></div>
+                <div class="project-body text-center">
+                    <span class="tag tag-energy">G3EI / GIL</span>
+                    <i class="fas fa-solar-panel project-icon" style="color: #27ae60;"></i>
+                    <h4 class="fw-bold">Smart Micro-Grid</h4>
+                    <p class="text-muted">Optimisation de la consommation énergétique via un réseau de panneaux solaires intelligents.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENSA Tanger | Plateforme IA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --ensa-blue: #003366;
+            --ensa-orange: #e67e22;
+            --ensa-light: #f8f9fa;
+        }
+        body { font-family: 'Segoe UI', Roboto, sans-serif; background-color: var(--ensa-light); }
+        .navbar { 
+            background: var(--ensa-blue) !important; 
+            border-bottom: 4px solid var(--ensa-orange);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .nav-link { color: white !important; font-weight: 500; transition: 0.3s; }
+        .nav-link:hover { color: var(--ensa-orange) !important; }
+        footer { background: #1a1a1a; color: #bdc3c7; padding: 40px 0; margin-top: 60px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold" href="{% url 'accueil' %}">
+                <i class="fas fa-graduation-cap me-2"></i>ENSA TANGER
+            </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="{% url 'accueil' %}">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'cours' %}">Cours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'projets' %}">Projets</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-warning fw-bold px-4 rounded-pill" href="{% url 'diagnostic' %}">Diagnostic IA</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    {% block content %}{% endblock %}
+
+    <footer>
+        <div class="container text-center">
+            <p>© 2026 École Nationale des Sciences Appliquées de Tanger</p>
+            <small>Plateforme de Recommandation Académique Intelligente</small>
+        </div>
+    </footer>
+</body>
+</html>

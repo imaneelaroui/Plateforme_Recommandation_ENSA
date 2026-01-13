@@ -1,0 +1,116 @@
+{% extends "recommendation/base.html" %}
+
+{% block content %}
+<style>
+    /* Design spécifique pour les cours */
+    .filiere-header {
+        border-radius: 15px 15px 0 0;
+        padding: 15px;
+        font-weight: bold;
+        color: white;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .card-custom {
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+    .card-custom:hover { transform: scale(1.02); }
+    .module-list { list-style: none; padding: 0; }
+    .module-list li {
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 0.95rem;
+    }
+    .module-list li i { color: #e67e22; margin-right: 10px; }
+</style>
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold" style="color: #003366;">🎓 Offre de Formation ENSA Tanger</h1>
+        <p class="lead">Consultez les modules par filière pour l'année universitaire 2026</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card card-custom h-100">
+                <div class="filiere-header" style="background: #2c3e50;">💻 Génie Informatique</div>
+                <div class="card-body">
+                    <ul class="module-list">
+                        <li><i class="fas fa-check"></i>Intelligence Artificielle</li>
+                        <li><i class="fas fa-check"></i>Big Data & Analytics</li>
+                        <li><i class="fas fa-check"></i>Génie Logiciel Avancé</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom h-100">
+                <div class="filiere-header" style="background: #2980b9;">📡 Systèmes & Réseaux</div>
+                <div class="card-body">
+                    <ul class="module-list">
+                        <li><i class="fas fa-check"></i>Sécurité Informatique</li>
+                        <li><i class="fas fa-check"></i>Cloud Computing</li>
+                        <li><i class="fas fa-check"></i>Télécoms & 5G</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom h-100">
+                <div class="filiere-header" style="background: #27ae60;">⚙️ Industriel & Logistique</div>
+                <div class="card-body">
+                    <ul class="module-list">
+                        <li><i class="fas fa-check"></i>Gestion de Production</li>
+                        <li><i class="fas fa-check"></i>Supply Chain Management</li>
+                        <li><i class="fas fa-check"></i>Qualité ISO</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom h-100">
+                <div class="filiere-header" style="background: #f39c12;">🤖 GSEA</div>
+                <div class="card-body">
+                    <ul class="module-list">
+                        <li><i class="fas fa-check"></i>Automatique Industrielle</li>
+                        <li><i class="fas fa-check"></i>Robotique Mobile</li>
+                        <li><i class="fas fa-check"></i>Électronique Numérique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom h-100">
+                <div class="filiere-header" style="background: #16a085;">⚡ G3EI</div>
+                <div class="card-body">
+                    <ul class="module-list">
+                        <li><i class="fas fa-check"></i>Énergies Renouvelables</li>
+                        <li><i class="fas fa-check"></i>Réseaux Électriques</li>
+                        <li><i class="fas fa-check"></i>Efficacité Énergétique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-custom h-100">
+                <div class="filiere-header" style="background: #c0392b;">🏎️ Mécatronique</div>
+                <div class="card-body">
+                    <ul class="module-list">
+                        <li><i class="fas fa-check"></i>CAO & Fabrication</li>
+                        <li><i class="fas fa-check"></i>Microcontrôleurs</li>
+                        <li><i class="fas fa-check"></i>Systèmes Mécaniques</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
